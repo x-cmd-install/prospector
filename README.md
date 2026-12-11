@@ -36,22 +36,22 @@ Total: **9,645** lines of code across **283** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,080 · **Forks**: 185 · **Open issues**: 409 · **Contributors**: 92
+- **Stars**: 2,079 · **Forks**: 185 · **Open issues**: 410 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 401 · **Open PRs**: 1 · **Closed issues**: 380 · **Open issues**: 29 · **Commits**: 1697
+- **Releases**: 78 · **Merged PRs**: 401 · **Open PRs**: 1 · **Closed issues**: 380 · **Open issues**: 30 · **Commits**: 1697
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 18 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for prospector lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:31:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:05:30Z._
