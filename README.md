@@ -14,12 +14,12 @@ x install prospector
 
 ## Code insight
 
-Total: **9,645** lines of code across **283** files in the top 5 languages.
+Total: **9,727** lines of code across **285** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 5,878 | 510 | 1,407 | 198 |
-| Yaml | 1,693 | 58 | 341 | 62 |
+| Python | 5,958 | 512 | 1,422 | 200 |
+| Yaml | 1,695 | 58 | 341 | 62 |
 | ReStructuredText | 1,653 | 0 | 658 | 14 |
 | Toml | 157 | 2 | 14 | 8 |
 | Makefile | 143 | 6 | 28 | 1 |
@@ -32,7 +32,7 @@ Total: **9,645** lines of code across **283** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.21.0` (2026-12-07)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **9,645** lines of code across **283** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 401 · **Open PRs**: 1 · **Closed issues**: 381 · **Open issues**: 29 · **Commits**: 1697
+- **Releases**: 78 · **Merged PRs**: 402 · **Open PRs**: 1 · **Closed issues**: 382 · **Open issues**: 28 · **Commits**: 1699
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 18 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for prospector lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:00Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:49:26Z._
