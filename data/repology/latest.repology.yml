@@ -12,18 +12,6 @@
     - czchen@debian.org
   categories:
     - devel
-- repo: aur
-  srcname: prospector
-  binname: prospector
-  visiblename: prospector
-  version: R210
-  origversion: R210-1
-  status: outdated
-  summary: A roguelike in space
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - GPL2
 - repo: debian_unstable
   subrepo: sid/main
   srcname: prospector
@@ -119,6 +107,17 @@
   summary: Tool to analyse Python code and output information about errors, potential problems, convention violations and complexity
   maintainers:
     - kamadorueda@gmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: prospector
+  visiblename: prospector
+  version: 1.9.0
+  origversion: null
+  status: outdated
+  summary: Tool to analyse Python code and output information about errors, potential problems, convention violations and complexity
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
 - repo: nix_unstable
